@@ -28,10 +28,14 @@ Projets communautaires indépendants, **non affiliés à Business Geografic**.
 | **🧩 Modules GEO** | Modules d'extension à importer dans le Générateur GEO | |
 | &emsp;├ [📸 geo-module-panoramax](https://github.com/vienne-condrieu-agglomeration/geo-module-panoramax) | Vue immersive : affiche les photos à 360° [Panoramax](https://panoramax.fr) dans une application cartographique | JavaScript |
 | &emsp;├ [🌳 geo-module-dfi](https://github.com/vienne-condrieu-agglomeration/geo-module-dfi) | Filiation des parcelles (DFI de la DGFiP) : graphe des parcelles mères, des lots et des parcelles filles | JavaScript |
-| &emsp;└ [🪟 geo-module-compare-swipe](https://github.com/vienne-condrieu-agglomeration/geo-module-compare-swipe) | Comparateur de rasters (rideau et loupe) directement sur la carte | JavaScript |
+| &emsp;├ [🪟 geo-module-compare-swipe](https://github.com/vienne-condrieu-agglomeration/geo-module-compare-swipe) | Comparateur de rasters (rideau et loupe) directement sur la carte | JavaScript |
+| &emsp;├ [📖 geo-module-cadastre-guide](https://github.com/vienne-condrieu-agglomeration/geo-module-cadastre-guide) | Guide de lecture du cadastre : référence, MAJIC, propriétaires et fiche parcelle, expliqués aux agents qui débutent | JavaScript |
+| &emsp;└ [🏔️ geo-module-lidar-hd](https://github.com/vienne-condrieu-agglomeration/geo-module-lidar-hd) | Nuage de points LiDAR HD de l'IGN en 3D : profils en travers, maquette 3D (bâtiments LoD2, arbres), exports vidéo et DXF du terrain | JavaScript |
 | **🗄️ Données et intégrateurs** | Données ouvertes préparées pour les modules, lues par le navigateur (ni serveur ni base de données) | |
 | &emsp;├ [⚙️ geo-community-integrator-dfi](https://github.com/vienne-condrieu-agglomeration/geo-community-integrator-dfi) | Intégrateur : télécharge les DFI, les contrôle et les convertit en un fichier JSON par commune | Python |
-| &emsp;└ [🗂️ geo-community-data-dfi](https://github.com/vienne-condrieu-agglomeration/geo-community-data-dfi) | Données DFI publiées sur GitHub Pages, régénérées à chaque nouvelle situation de la DGFiP | JSON, GitHub Actions |
+| &emsp;├ [🗂️ geo-community-data-dfi](https://github.com/vienne-condrieu-agglomeration/geo-community-data-dfi) | Données DFI publiées sur GitHub Pages, régénérées à chaque nouvelle situation de la DGFiP | JSON, GitHub Actions |
+| &emsp;├ [⚙️ geo-community-integrator-city3d](https://github.com/vienne-condrieu-agglomeration/geo-community-integrator-city3d) | Intégrateur : reconstruit les bâtiments LoD2 (roofer) et la canopée (PDAL) à partir du LiDAR HD, un fichier par dalle | Python |
+| &emsp;└ [🗂️ geo-community-data-city3d](https://github.com/vienne-condrieu-agglomeration/geo-community-data-city3d) | Données de la maquette 3D publiées sur GitHub Pages, par dalle LiDAR HD (neuf dalles du centre de Vienne pour commencer) | JSON, GitHub Actions |
 
 ### 🛠️ Outils de déploiement et de cartographie
 
